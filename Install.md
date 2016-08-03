@@ -2,8 +2,8 @@ Configure your mikrotik, in this example the internal "secure" network is 192.16
 
 Enable API
 
- /ip service enable [find name=api]
- /ip service set address=192.168.0.0/24 [find name=api]
+` /ip service enable [find name=api]`
+ `/ip service set address=192.168.0.0/24 [find name=api]`
 
 Create firewall rule that block all traffic from ip address in address-list fail2ban
 
