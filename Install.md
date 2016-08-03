@@ -24,4 +24,19 @@ For Ubuntu/Debian
 
 `apt-get install python3-pip`
 
-`pip3 install tikapy argparse `
+`pip3 install tikapy argparse`
+
+Create  /etc/fail2ban/script folder and save the fail2ban_mikrotik.py script into
+
+`mkdir /etc/fail2ban/script`
+
+`mv /tmp/fail2ban_mikrotik/fail2ban_mikrotik.py /etc/fail2ban/script`
+
+`chmod +x /etc/fail2ban/script/fail2ban_mikrotik.py`
+
+Save action file mtk.conf into /etc/fail2ban/action.d/ folder
+
+`mv /tmp/fail2ban_mikrotik/mtk.conf /etc/fail2ban/action.d/`
+
+Change MIKROTIKIP and VERYSECUREPASSWORD value in the mtk.conf file
+
