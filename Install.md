@@ -40,3 +40,8 @@ Save action file mtk.conf into /etc/fail2ban/action.d/ folder
 
 Change MIKROTIKIP and VERYSECUREPASSWORD value in the mtk.conf file
 
+Add the action mtk in the jail section  
+
+`action = mtk[list=fail2ban]`
+
+
