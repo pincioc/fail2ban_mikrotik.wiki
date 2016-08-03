@@ -45,3 +45,4 @@ Add the action mtk in the jail section
 `action = mtk[list=fail2ban]`
 
 
+That's all folks
