@@ -28,6 +28,8 @@ Create firewall rule that block all traffic from ip address in address-list fail
 
 `pip3 install tikapy argparse`
 
+# Install and configure fail2ban script
+
 Create  /etc/fail2ban/script folder and save the fail2ban_mikrotik.py script into
 
 `mkdir /etc/fail2ban/script`
