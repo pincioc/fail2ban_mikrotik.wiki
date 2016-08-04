@@ -11,6 +11,7 @@ Configure your mikrotik, in this example the internal "secure" network is 192.16
 Create firewall rule that block all traffic from ip address in address-list fail2ban
 
 `/ip firewall filter add action=drop chain=forward comment="Fail2ban" src-address-list=fail2ban`
+`/ip firewall filter add action=drop chain=input comment="Fail2ban" src-address-list=fail2ban`
 
 ## Create API group
 
