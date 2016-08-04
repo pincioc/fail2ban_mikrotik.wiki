@@ -30,6 +30,10 @@ Create firewall rule that block all traffic from ip address in address-list fail
 
 # Install and configure fail2ban script
 
+`cd /tmp/`
+
+`git clone https://github.com/pincioc/fail2ban_mikrotik.git`
+
 Create  /etc/fail2ban/script folder and save the fail2ban_mikrotik.py script into
 
 `mkdir /etc/fail2ban/script`
