@@ -51,7 +51,7 @@ Change MIKROTIKIP and VERYSECUREPASSWORD value in the mtk.conf file
 
 Add the action mtk in the jail section  
 
-`action = mtk[list=fail2ban, time="7d 01:00:00"]`
+`action = mtk[list=fail2ban, dtime=7d]`
 
 
 That's all folks
